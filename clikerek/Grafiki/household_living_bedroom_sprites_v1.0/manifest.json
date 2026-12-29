@@ -1,0 +1,892 @@
+{
+  "pack": "Living and Bedroom Furniture",
+  "collection": "Household",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    1128,
+    1734
+  ],
+  "world_scale": {
+    "px_per_tile": 256,
+    "tile_diamond_px": [
+      256,
+      128
+    ],
+    "metres_per_tile": 1.5,
+    "px_per_metre_height": 100,
+    "note": "All props share this scale. It matches the 128x64 Cozy Shops Foundations tiles drawn at 2x (nearest-neighbour)."
+  },
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite. source_cell/source_trim refer to source/source_sheet.png before scaling (divide by the scale_factor).",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "three_seat_sofa",
+      "file": "sprites/01_three_seat_sofa.png",
+      "width": 264,
+      "height": 201,
+      "pivot_pixels": [
+        132,
+        193
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 2.1,
+        "depth": 0.9,
+        "height": 0.85
+      },
+      "source_cell": [
+        0,
+        0,
+        281,
+        285
+      ],
+      "source_trim": [
+        22,
+        73,
+        270,
+        258
+      ],
+      "sha256": "be021546dfc0e9612a61ba05ae6396287c63e5e93054d6497fa4e44fa63e1b28",
+      "atlas_rect": [
+        9,
+        44,
+        264,
+        201
+      ]
+    },
+    {
+      "id": 2,
+      "name": "compact_loveseat",
+      "file": "sprites/02_compact_loveseat.png",
+      "width": 234,
+      "height": 199,
+      "pivot_pixels": [
+        117,
+        191
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.5,
+        "depth": 0.85,
+        "height": 0.85
+      },
+      "source_cell": [
+        281,
+        0,
+        524,
+        273
+      ],
+      "source_trim": [
+        12,
+        75,
+        230,
+        258
+      ],
+      "sha256": "39ab4914af6ce3c44f27c3d38ac78b29e207a9a1d30067aba2663397cca1acc4",
+      "atlas_rect": [
+        306,
+        45,
+        234,
+        199
+      ]
+    },
+    {
+      "id": 3,
+      "name": "recliner_with_footrest",
+      "file": "sprites/03_recliner_with_footrest.png",
+      "width": 228,
+      "height": 218,
+      "pivot_pixels": [
+        114,
+        210
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 0.85,
+        "depth": 1.4,
+        "height": 1.0
+      },
+      "source_cell": [
+        524,
+        0,
+        765,
+        286
+      ],
+      "source_trim": [
+        13,
+        57,
+        225,
+        259
+      ],
+      "sha256": "ff6a8933f7ca09f8d8f2d8708c205cea8c0a3a789762cbbc9669ef59a262f3fb",
+      "atlas_rect": [
+        591,
+        35,
+        228,
+        218
+      ]
+    },
+    {
+      "id": 4,
+      "name": "chaise_lounge",
+      "file": "sprites/04_chaise_lounge.png",
+      "width": 241,
+      "height": 197,
+      "pivot_pixels": [
+        120,
+        189
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.7,
+        "depth": 0.75,
+        "height": 0.85
+      },
+      "source_cell": [
+        765,
+        0,
+        1024,
+        280
+      ],
+      "source_trim": [
+        19,
+        81,
+        244,
+        262
+      ],
+      "sha256": "5c23274a574ab1b088b846cf0ab0347224141a1d4ff9444fb285ef0c46665345",
+      "atlas_rect": [
+        866,
+        46,
+        241,
+        197
+      ]
+    },
+    {
+      "id": 5,
+      "name": "low_coffee_table",
+      "file": "sprites/05_low_coffee_table.png",
+      "width": 177,
+      "height": 131,
+      "pivot_pixels": [
+        88,
+        123
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 1.1,
+        "depth": 0.6,
+        "height": 0.45
+      },
+      "source_cell": [
+        0,
+        285,
+        298,
+        503
+      ],
+      "source_trim": [
+        28,
+        28,
+        271,
+        201
+      ],
+      "sha256": "7b48b11fcf88b66ae96166beff88b51e39a3719273fade37849f78012e5a78d0",
+      "atlas_rect": [
+        52,
+        368,
+        177,
+        131
+      ]
+    },
+    {
+      "id": 6,
+      "name": "square_end_table",
+      "file": "sprites/06_square_end_table.png",
+      "width": 84,
+      "height": 112,
+      "pivot_pixels": [
+        42,
+        104
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.5,
+        "depth": 0.5,
+        "height": 0.55
+      },
+      "source_cell": [
+        298,
+        273,
+        491,
+        508
+      ],
+      "source_trim": [
+        26,
+        16,
+        166,
+        209
+      ],
+      "sha256": "da08a99eced6102070f909738e9ac2d7004ee0fcfc8d7fc1cafa95523a0fd4b8",
+      "atlas_rect": [
+        381,
+        377,
+        84,
+        112
+      ]
+    },
+    {
+      "id": 7,
+      "name": "television_cabinet",
+      "file": "sprites/07_television_cabinet.png",
+      "width": 203,
+      "height": 148,
+      "pivot_pixels": [
+        101,
+        140
+      ],
+      "scale_factor": "3/4",
+      "real_size_m": {
+        "width": 1.6,
+        "depth": 0.45,
+        "height": 0.55
+      },
+      "source_cell": [
+        491,
+        286,
+        789,
+        498
+      ],
+      "source_trim": [
+        27,
+        28,
+        277,
+        206
+      ],
+      "sha256": "a634f31e339050c9a95c08ca4d0673f6163f648e035434c1ae1ad5f35453f09d",
+      "atlas_rect": [
+        603,
+        359,
+        203,
+        148
+      ]
+    },
+    {
+      "id": 8,
+      "name": "low_bookcase",
+      "file": "sprites/08_low_bookcase.png",
+      "width": 140,
+      "height": 151,
+      "pivot_pixels": [
+        70,
+        143
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 1.0,
+        "depth": 0.3,
+        "height": 0.9
+      },
+      "source_cell": [
+        789,
+        280,
+        1024,
+        530
+      ],
+      "source_trim": [
+        22,
+        18,
+        210,
+        223
+      ],
+      "sha256": "7c9456dad64c34032607220f3ab30b88bb2b1ea6e3db403acc408fa26a06075f",
+      "atlas_rect": [
+        917,
+        358,
+        140,
+        151
+      ]
+    },
+    {
+      "id": 9,
+      "name": "double_bed",
+      "file": "sprites/09_double_bed.png",
+      "width": 282,
+      "height": 242,
+      "pivot_pixels": [
+        141,
+        234
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.5,
+        "depth": 2.0,
+        "height": 1.0
+      },
+      "source_cell": [
+        0,
+        503,
+        287,
+        771
+      ],
+      "source_trim": [
+        14,
+        17,
+        280,
+        243
+      ],
+      "sha256": "514dbabbb1a283c4cc8d5d1c7cf9cc956a45870c6e71f6c82f6626a1695ddbf3",
+      "atlas_rect": [
+        0,
+        601,
+        282,
+        242
+      ]
+    },
+    {
+      "id": 10,
+      "name": "single_bed",
+      "file": "sprites/10_single_bed.png",
+      "width": 226,
+      "height": 219,
+      "pivot_pixels": [
+        113,
+        211
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 0.95,
+        "depth": 2.0,
+        "height": 0.9
+      },
+      "source_cell": [
+        287,
+        508,
+        520,
+        749
+      ],
+      "source_trim": [
+        7,
+        26,
+        217,
+        229
+      ],
+      "sha256": "c20a56d4c5e0792e1f15f53fb48ac277cf65907d91361851c8128f8e9e94eafb",
+      "atlas_rect": [
+        310,
+        613,
+        226,
+        219
+      ]
+    },
+    {
+      "id": 11,
+      "name": "wooden_bunk_bed",
+      "file": "sprites/11_wooden_bunk_bed.png",
+      "width": 239,
+      "height": 255,
+      "pivot_pixels": [
+        119,
+        247
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.0,
+        "depth": 2.0,
+        "height": 1.6
+      },
+      "source_cell": [
+        520,
+        498,
+        795,
+        747
+      ],
+      "source_trim": [
+        17,
+        8,
+        240,
+        247
+      ],
+      "sha256": "1f178c33f539287197c49e751f4fcfeed9263915710cd54ca6250807c223b382",
+      "atlas_rect": [
+        585,
+        595,
+        239,
+        255
+      ]
+    },
+    {
+      "id": 12,
+      "name": "two_drawer_nightstand",
+      "file": "sprites/12_two_drawer_nightstand.png",
+      "width": 93,
+      "height": 99,
+      "pivot_pixels": [
+        46,
+        91
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.45,
+        "depth": 0.4,
+        "height": 0.55
+      },
+      "source_cell": [
+        795,
+        530,
+        1024,
+        742
+      ],
+      "source_trim": [
+        36,
+        28,
+        194,
+        195
+      ],
+      "sha256": "9b2aabfcd9cd0e630fe0b1f6afdfa62e271c76ef1352db7417daf831bc6a9f8c",
+      "atlas_rect": [
+        940,
+        673,
+        93,
+        99
+      ]
+    },
+    {
+      "id": 13,
+      "name": "wide_six_drawer_dresser",
+      "file": "sprites/13_wide_six_drawer_dresser.png",
+      "width": 201,
+      "height": 174,
+      "pivot_pixels": [
+        100,
+        166
+      ],
+      "scale_factor": "3/4",
+      "real_size_m": {
+        "width": 1.5,
+        "depth": 0.5,
+        "height": 0.85
+      },
+      "source_cell": [
+        0,
+        771,
+        302,
+        1041
+      ],
+      "source_trim": [
+        21,
+        24,
+        270,
+        237
+      ],
+      "sha256": "194b2da12768a343746911b0c15f9af48d20d2a84880b90778b5856cce76252c",
+      "atlas_rect": [
+        40,
+        924,
+        201,
+        174
+      ]
+    },
+    {
+      "id": 14,
+      "name": "tall_five_drawer_chest",
+      "file": "sprites/14_tall_five_drawer_chest.png",
+      "width": 117,
+      "height": 205,
+      "pivot_pixels": [
+        58,
+        197
+      ],
+      "scale_factor": "3/4",
+      "real_size_m": {
+        "width": 0.8,
+        "depth": 0.5,
+        "height": 1.3
+      },
+      "source_cell": [
+        302,
+        749,
+        514,
+        1045
+      ],
+      "source_trim": [
+        33,
+        12,
+        169,
+        265
+      ],
+      "sha256": "0e68ac34a13b4905988e7f2e4c47484af35b831feb2a54ba8718bd39cce39342",
+      "atlas_rect": [
+        364,
+        909,
+        117,
+        205
+      ]
+    },
+    {
+      "id": 15,
+      "name": "double_door_wardrobe",
+      "file": "sprites/15_double_door_wardrobe.png",
+      "width": 198,
+      "height": 289,
+      "pivot_pixels": [
+        99,
+        281
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 2.0
+      },
+      "source_cell": [
+        514,
+        747,
+        778,
+        1045
+      ],
+      "source_trim": [
+        42,
+        3,
+        224,
+        276
+      ],
+      "sha256": "d67c40b159fd1b1323abfd442da3e5c4dd7fc4ea8c21e8208375e9e67cb1694b",
+      "atlas_rect": [
+        606,
+        867,
+        198,
+        289
+      ]
+    },
+    {
+      "id": 16,
+      "name": "dressing_vanity_with_stool",
+      "file": "sprites/16_dressing_vanity_with_stool.png",
+      "width": 150,
+      "height": 212,
+      "pivot_pixels": [
+        75,
+        204
+      ],
+      "scale_factor": "3/4",
+      "real_size_m": {
+        "width": 1.1,
+        "depth": 0.5,
+        "height": 1.5
+      },
+      "source_cell": [
+        778,
+        742,
+        1024,
+        1032
+      ],
+      "source_trim": [
+        39,
+        17,
+        221,
+        281
+      ],
+      "sha256": "4593ef2834dc2c4458c1503f6cf751b607775aaab6f8d9ca0b6014d64835de4f",
+      "atlas_rect": [
+        912,
+        905,
+        150,
+        212
+      ]
+    },
+    {
+      "id": 17,
+      "name": "vanity_stool",
+      "file": "sprites/17_vanity_stool.png",
+      "width": 99,
+      "height": 98,
+      "pivot_pixels": [
+        49,
+        90
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.4,
+        "depth": 0.35,
+        "height": 0.45
+      },
+      "source_cell": [
+        0,
+        1041,
+        253,
+        1263
+      ],
+      "source_trim": [
+        51,
+        33,
+        219,
+        199
+      ],
+      "sha256": "ef11b993577181a41653e1603cfd06038c891ec01068822ee931aa9948e00d25",
+      "atlas_rect": [
+        91,
+        1251,
+        99,
+        98
+      ]
+    },
+    {
+      "id": 18,
+      "name": "bedroom_storage_bench",
+      "file": "sprites/18_bedroom_storage_bench.png",
+      "width": 164,
+      "height": 127,
+      "pivot_pixels": [
+        82,
+        119
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 1.1,
+        "depth": 0.45,
+        "height": 0.48
+      },
+      "source_cell": [
+        253,
+        1045,
+        532,
+        1256
+      ],
+      "source_trim": [
+        34,
+        30,
+        256,
+        199
+      ],
+      "sha256": "5e4c2556401eac76b74359a641d741e164e8568cb403755483986529164fa178",
+      "atlas_rect": [
+        341,
+        1237,
+        164,
+        127
+      ]
+    },
+    {
+      "id": 19,
+      "name": "fabric_ottoman",
+      "file": "sprites/19_fabric_ottoman.png",
+      "width": 105,
+      "height": 104,
+      "pivot_pixels": [
+        52,
+        96
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 0.42
+      },
+      "source_cell": [
+        532,
+        1045,
+        774,
+        1265
+      ],
+      "source_trim": [
+        23,
+        22,
+        203,
+        200
+      ],
+      "sha256": "41779b73a24c60bad6adb95a53f6105d67b60e6e5ef7cbc846844edf18f36273",
+      "atlas_rect": [
+        652,
+        1248,
+        105,
+        104
+      ]
+    },
+    {
+      "id": 20,
+      "name": "shoe_storage_cabinet",
+      "file": "sprites/20_shoe_storage_cabinet.png",
+      "width": 137,
+      "height": 152,
+      "pivot_pixels": [
+        68,
+        144
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 0.9,
+        "depth": 0.35,
+        "height": 1.0
+      },
+      "source_cell": [
+        774,
+        1032,
+        1024,
+        1257
+      ],
+      "source_trim": [
+        39,
+        10,
+        221,
+        214
+      ],
+      "sha256": "4b919e99126a5efc271e5331c4b9f0eff4740b3cf9b43f30fc662a91563a54f0",
+      "atlas_rect": [
+        918,
+        1224,
+        137,
+        152
+      ]
+    },
+    {
+      "id": 21,
+      "name": "entry_console_table",
+      "file": "sprites/21_entry_console_table.png",
+      "width": 164,
+      "height": 152,
+      "pivot_pixels": [
+        82,
+        144
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 1.2,
+        "depth": 0.35,
+        "height": 0.8
+      },
+      "source_cell": [
+        0,
+        1263,
+        278,
+        1536
+      ],
+      "source_trim": [
+        32,
+        24,
+        255,
+        229
+      ],
+      "sha256": "1f0b333e224054992782840be7a7728d78152bf312f61b790a8e60eeaa00ceeb",
+      "atlas_rect": [
+        59,
+        1513,
+        164,
+        152
+      ]
+    },
+    {
+      "id": 22,
+      "name": "folding_room_screen",
+      "file": "sprites/22_folding_room_screen.png",
+      "width": 208,
+      "height": 235,
+      "pivot_pixels": [
+        104,
+        227
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 1.5,
+        "depth": 0.3,
+        "height": 1.75
+      },
+      "source_cell": [
+        278,
+        1256,
+        544,
+        1536
+      ],
+      "source_trim": [
+        24,
+        13,
+        216,
+        232
+      ],
+      "sha256": "b7c02b02ea9cfb68499e2096896674671904074304350e3ecacc17e40f9ae88f",
+      "atlas_rect": [
+        319,
+        1472,
+        208,
+        235
+      ]
+    },
+    {
+      "id": 23,
+      "name": "framed_wall_mirror",
+      "file": "sprites/23_framed_wall_mirror.png",
+      "width": 74,
+      "height": 116,
+      "pivot_pixels": [
+        37,
+        108
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.6,
+        "depth": 0.05,
+        "height": 0.9
+      },
+      "source_cell": [
+        544,
+        1265,
+        784,
+        1536
+      ],
+      "source_trim": [
+        50,
+        21,
+        167,
+        222
+      ],
+      "sha256": "e1ca4e13eed33b1efe51cc46badc7eaf3909f66b5fd04da5a615cf3633e7a615",
+      "atlas_rect": [
+        668,
+        1531,
+        74,
+        116
+      ]
+    },
+    {
+      "id": 24,
+      "name": "freestanding_coat_rack",
+      "file": "sprites/24_freestanding_coat_rack.png",
+      "width": 95,
+      "height": 241,
+      "pivot_pixels": [
+        47,
+        233
+      ],
+      "scale_factor": "1",
+      "real_size_m": {
+        "width": 0.5,
+        "depth": 0.5,
+        "height": 1.8
+      },
+      "source_cell": [
+        784,
+        1257,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        74,
+        11,
+        153,
+        236
+      ],
+      "sha256": "97f1ad67405aef89e4e43d1e120e5c6eac06d95054330895b1ebcb47d8fd9094",
+      "atlas_rect": [
+        939,
+        1469,
+        95,
+        241
+      ]
+    }
+  ]
+}

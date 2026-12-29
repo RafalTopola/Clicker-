@@ -10,6 +10,8 @@ extends Control
 @onready var prestige_label: Label = $CanvasLayer/ShopPanel/PrestigePointsLabel
 @onready var custom_cursor: TextureRect = $CanvasLayer/CustomCursor
 
+const UPGRADE_SLOT_SCENE: PackedScene = preload("res://UpgradeSlot.tscn")
+
 var all_upgrades: Array[UpgradeItem] = []
 
 func _ready() -> void:
@@ -85,7 +87,7 @@ func _define_upgrades():
 func _populate_shop():
 	for child in upgrades_container.get_children():
 		child.queue_free()
-		
+
 	var tier_icons = {
 		1: [
 			"res://Grafiki/Ulepszenia (przedmioty)/MaskaFreddy.png",
@@ -143,90 +145,28 @@ func _populate_shop():
 			"res://Grafiki/Ulepszenia (przedmioty)/Jednorozec.png"
 		]
 	}
-		
+
 	for upgrade in all_upgrades:
-		var panel = PanelContainer.new()
-		panel.custom_minimum_size = Vector2(0, 175)
-		
-		var style = StyleBoxTexture.new()
-		style.texture = load("res://Grafiki/Sklep/Ramka_Przedmiotu.png")
-		panel.add_theme_stylebox_override("panel", style)
-		
-		var hbox = HBoxContainer.new()
-		panel.add_child(hbox)
-		
-		var icon_container = Control.new()
-		icon_container.custom_minimum_size = Vector2(90, 90)
-		icon_container.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		
-		var icon_panel = Panel.new()
-		icon_panel.custom_minimum_size = Vector2(90, 90)
-		icon_panel.size = Vector2(90, 90)
-		
-		var icon_style = StyleBoxTexture.new()
-		icon_style.texture = load("res://Grafiki/Sklep/Ramka_Grafiki_Przedmiotu.png")
-		icon_style.content_margin_left = 6
-		icon_style.content_margin_right = 6
-		icon_style.content_margin_top = 6
-		icon_style.content_margin_bottom = 6
-		icon_panel.add_theme_stylebox_override("panel", icon_style)
-		
-		var icon_rect = TextureRect.new()
-		icon_rect.custom_minimum_size = Vector2(70, 70)
-		icon_rect.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
-		icon_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		
-		var current_icon_path = upgrade.icon_path
+		var slot := UPGRADE_SLOT_SCENE.instantiate()
+		var current_icon_path: String = upgrade.icon_path
 		if tier_icons.has(upgrade.id):
-			var icons_array = tier_icons[upgrade.id]
-			var tier_index = clamp(upgrade._item_tier - 1, 0, icons_array.size() - 1)
+			var icons_array: Array = tier_icons[upgrade.id]
+			var tier_index: int = clamp(upgrade._item_tier - 1, 0, icons_array.size() - 1)
 			current_icon_path = icons_array[tier_index]
-				
-		if current_icon_path != "":
-			var tex = load(current_icon_path)
-			if tex:
-				icon_rect.texture = tex
-		
-		# Ramka oraz ikona do wspólnego kontenera nakładkowego
-		icon_container.add_child(icon_panel)
-		icon_container.add_child(icon_rect)
-		
-		# Wrzucenie gotowego kontenera do głównego wiersza
-		hbox.add_child(icon_container)
-		
-		var info_vbox = VBoxContainer.new()
-		info_vbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		
-		var name_label = Label.new()
-		name_label.text = upgrade.item_name + " (Tier " + str(upgrade.get_item_tier()) + ")"
-		info_vbox.add_child(name_label)
-		
-		var status_label = Label.new()
-		status_label.text = "Poziom: " + str(upgrade.get_level()) + " | Koszt: " + str(snapped(upgrade.get_current_cost(), 0.1))
-		info_vbox.add_child(status_label)
-		
-		hbox.add_child(info_vbox)
-		
-		var buttons_vbox = VBoxContainer.new()
-		
-		var buy_btn = Button.new()
-		buy_btn.text = "Kup"
-		buy_btn.pressed.connect(_on_upgrade_bought.bind(upgrade, status_label))
-		buttons_vbox.add_child(buy_btn)
-		
-		var evolve_btn = Button.new()
-		if upgrade._item_tier < 3:
-			evolve_btn.text = "Ulepsz Tier (" + str(upgrade._item_tier * 1) + " pkt)"
-			evolve_btn.pressed.connect(func(): try_evolve_upgrade(upgrade))
-		else:
-			evolve_btn.text = "MAX TIER"
-			evolve_btn.disabled = true
-		buttons_vbox.add_child(evolve_btn)
-		
-		hbox.add_child(buttons_vbox)
-		
-		upgrades_container.add_child(panel)
-		
+
+		upgrades_container.add_child(slot)
+		slot.setup(upgrade, current_icon_path)
+		slot.buy_requested.connect(_on_slot_buy_requested)
+		slot.evolve_requested.connect(_on_slot_evolve_requested)
+
+func _on_slot_buy_requested(upgrade: UpgradeItem, slot) -> void:
+	if upgrade.buy():
+		slot.refresh()
+		_check_visual_unlocks(upgrade.id)
+
+func _on_slot_evolve_requested(upgrade: UpgradeItem, _slot) -> void:
+	try_evolve_upgrade(upgrade)
+
 func _on_upgrade_bought(upgrade: UpgradeItem, status_label: Label):
 	if upgrade.buy():
 		status_label.text = "Poziom: " + str(upgrade._level) + " | Koszt: " + str(snapped(upgrade._current_cost, 0.1))

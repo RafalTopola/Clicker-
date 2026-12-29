@@ -1,0 +1,892 @@
+{
+  "pack": "Electronics and Home Details",
+  "collection": "Household",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    692,
+    1296
+  ],
+  "world_scale": {
+    "px_per_tile": 256,
+    "tile_diamond_px": [
+      256,
+      128
+    ],
+    "metres_per_tile": 1.5,
+    "px_per_metre_height": 100,
+    "note": "All props share this scale. It matches the 128x64 Cozy Shops Foundations tiles drawn at 2x (nearest-neighbour)."
+  },
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite. source_cell/source_trim refer to source/source_sheet.png before scaling (divide by the scale_factor).",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "computer_desk",
+      "file": "sprites/01_computer_desk.png",
+      "width": 173,
+      "height": 150,
+      "pivot_pixels": [
+        86,
+        142
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.75
+      },
+      "source_cell": [
+        0,
+        0,
+        290,
+        272
+      ],
+      "source_trim": [
+        39,
+        50,
+        275,
+        251
+      ],
+      "sha256": "8b3e599ea04332bf544072018280d5ae6826d18e7687c730b732c5fbe3deab56",
+      "atlas_rect": [
+        0,
+        33,
+        173,
+        150
+      ]
+    },
+    {
+      "id": 2,
+      "name": "swivel_office_chair",
+      "file": "sprites/02_swivel_office_chair.png",
+      "width": 125,
+      "height": 173,
+      "pivot_pixels": [
+        62,
+        165
+      ],
+      "scale_factor": "2/3",
+      "real_size_m": {
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 1.1
+      },
+      "source_cell": [
+        290,
+        0,
+        505,
+        304
+      ],
+      "source_trim": [
+        16,
+        26,
+        180,
+        262
+      ],
+      "sha256": "c2405c83aaa00b9119fab6222a9ca8a1aa16537dbdaa626f83783050a4e1ba11",
+      "atlas_rect": [
+        197,
+        21,
+        125,
+        173
+      ]
+    },
+    {
+      "id": 3,
+      "name": "desktop_monitor",
+      "file": "sprites/03_desktop_monitor.png",
+      "width": 83,
+      "height": 82,
+      "pivot_pixels": [
+        41,
+        74
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.6,
+        "depth": 0.2,
+        "height": 0.45
+      },
+      "source_cell": [
+        505,
+        0,
+        779,
+        278
+      ],
+      "source_trim": [
+        36,
+        60,
+        239,
+        259
+      ],
+      "sha256": "51a0d7a9416f1acddc57426e228b56d01cb725ebbab16f342411d39c53bbf956",
+      "atlas_rect": [
+        391,
+        67,
+        83,
+        82
+      ]
+    },
+    {
+      "id": 4,
+      "name": "computer_tower",
+      "file": "sprites/04_computer_tower.png",
+      "width": 68,
+      "height": 89,
+      "pivot_pixels": [
+        34,
+        81
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.2,
+        "depth": 0.45,
+        "height": 0.45
+      },
+      "source_cell": [
+        779,
+        0,
+        1024,
+        275
+      ],
+      "source_trim": [
+        38,
+        39,
+        196,
+        259
+      ],
+      "sha256": "ec8ba7872b578292e41550b309f9f1d1fe61ccfac8a8274c5bcc56d363ca1349",
+      "atlas_rect": [
+        571,
+        63,
+        68,
+        89
+      ]
+    },
+    {
+      "id": 5,
+      "name": "open_laptop",
+      "file": "sprites/05_open_laptop.png",
+      "width": 60,
+      "height": 57,
+      "pivot_pixels": [
+        30,
+        49
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.33,
+        "depth": 0.23,
+        "height": 0.22
+      },
+      "source_cell": [
+        0,
+        272,
+        269,
+        523
+      ],
+      "source_trim": [
+        30,
+        20,
+        253,
+        227
+      ],
+      "sha256": "04d91470696528d87d37c9bf61150b3e0761fb403bcc1ed6c605747cfb8c9de9",
+      "atlas_rect": [
+        56,
+        295,
+        60,
+        57
+      ]
+    },
+    {
+      "id": 6,
+      "name": "keyboard_mouse_set",
+      "file": "sprites/06_keyboard_mouse_set.png",
+      "width": 60,
+      "height": 44,
+      "pivot_pixels": [
+        30,
+        36
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.45,
+        "depth": 0.15,
+        "height": 0.03
+      },
+      "source_cell": [
+        269,
+        304,
+        520,
+        511
+      ],
+      "source_trim": [
+        17,
+        41,
+        240,
+        181
+      ],
+      "sha256": "d3f874b0d0678ce3d2c610b31f29a2c68766264677c4792dd45114f156a4f473",
+      "atlas_rect": [
+        229,
+        302,
+        60,
+        44
+      ]
+    },
+    {
+      "id": 7,
+      "name": "widescreen_television",
+      "file": "sprites/07_widescreen_television.png",
+      "width": 127,
+      "height": 121,
+      "pivot_pixels": [
+        63,
+        113
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 1.2,
+        "depth": 0.25,
+        "height": 0.75
+      },
+      "source_cell": [
+        520,
+        278,
+        782,
+        522
+      ],
+      "source_trim": [
+        11,
+        20,
+        234,
+        232
+      ],
+      "sha256": "9221743516fcb9211c998a17b79e3a535a5c643ca8f74dc8f3ec05220264df99",
+      "atlas_rect": [
+        369,
+        263,
+        127,
+        121
+      ]
+    },
+    {
+      "id": 8,
+      "name": "game_console_controller_set",
+      "file": "sprites/08_game_console_controller_set.png",
+      "width": 77,
+      "height": 84,
+      "pivot_pixels": [
+        38,
+        76
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.4,
+        "depth": 0.3,
+        "height": 0.4
+      },
+      "source_cell": [
+        782,
+        275,
+        1024,
+        514
+      ],
+      "source_trim": [
+        27,
+        16,
+        210,
+        221
+      ],
+      "sha256": "1f5e2220630c0719f1dd71ffac88e71e8971706193405d95938440f7a468d853",
+      "atlas_rect": [
+        567,
+        282,
+        77,
+        84
+      ]
+    },
+    {
+      "id": 9,
+      "name": "bookshelf_speaker_pair",
+      "file": "sprites/09_bookshelf_speaker_pair.png",
+      "width": 87,
+      "height": 77,
+      "pivot_pixels": [
+        43,
+        69
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.5,
+        "depth": 0.2,
+        "height": 0.3
+      },
+      "source_cell": [
+        0,
+        523,
+        275,
+        735
+      ],
+      "source_trim": [
+        42,
+        23,
+        256,
+        208
+      ],
+      "sha256": "89e76d48c5bccc978a4ed9311e02bd6e1292bb595cec22217e856e093a9c06d1",
+      "atlas_rect": [
+        43,
+        501,
+        87,
+        77
+      ]
+    },
+    {
+      "id": 10,
+      "name": "wireless_router",
+      "file": "sprites/10_wireless_router.png",
+      "width": 47,
+      "height": 49,
+      "pivot_pixels": [
+        23,
+        41
+      ],
+      "scale_factor": "1/6",
+      "real_size_m": {
+        "width": 0.22,
+        "depth": 0.15,
+        "height": 0.18
+      },
+      "source_cell": [
+        275,
+        511,
+        506,
+        749
+      ],
+      "source_trim": [
+        20,
+        25,
+        208,
+        223
+      ],
+      "sha256": "71806445b347ee0c9af8636bfee711c9e991bc05734ce0017f56f7ba5836ae57",
+      "atlas_rect": [
+        236,
+        515,
+        47,
+        49
+      ]
+    },
+    {
+      "id": 11,
+      "name": "desktop_printer",
+      "file": "sprites/11_desktop_printer.png",
+      "width": 73,
+      "height": 68,
+      "pivot_pixels": [
+        36,
+        60
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.42,
+        "depth": 0.36,
+        "height": 0.22
+      },
+      "source_cell": [
+        506,
+        522,
+        784,
+        764
+      ],
+      "source_trim": [
+        23,
+        13,
+        253,
+        223
+      ],
+      "sha256": "8378ff0c8b41c6b14b03e3c25bd9f02abe6298e11c0ee14a66e581be43adbe63",
+      "atlas_rect": [
+        396,
+        506,
+        73,
+        68
+      ]
+    },
+    {
+      "id": 12,
+      "name": "tabletop_fan",
+      "file": "sprites/12_tabletop_fan.png",
+      "width": 60,
+      "height": 69,
+      "pivot_pixels": [
+        30,
+        61
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.2,
+        "height": 0.4
+      },
+      "source_cell": [
+        784,
+        514,
+        1024,
+        761
+      ],
+      "source_trim": [
+        25,
+        17,
+        204,
+        233
+      ],
+      "sha256": "f0e470342b6f4b14777e11171d32ecd15e9448a8c54f8dec9a252d96677e67ab",
+      "atlas_rect": [
+        575,
+        505,
+        60,
+        69
+      ]
+    },
+    {
+      "id": 13,
+      "name": "brass_floor_lamp",
+      "file": "sprites/13_brass_floor_lamp.png",
+      "width": 85,
+      "height": 216,
+      "pivot_pixels": [
+        42,
+        208
+      ],
+      "scale_factor": "3/4",
+      "real_size_m": {
+        "width": 0.4,
+        "depth": 0.4,
+        "height": 1.6
+      },
+      "source_cell": [
+        0,
+        735,
+        245,
+        1030
+      ],
+      "source_trim": [
+        94,
+        4,
+        187,
+        274
+      ],
+      "sha256": "9a7e982944e920ca8311c24212f3882e13c958d1375049b5a30e54fff3f85136",
+      "atlas_rect": [
+        44,
+        648,
+        85,
+        216
+      ]
+    },
+    {
+      "id": 14,
+      "name": "adjustable_desk_lamp",
+      "file": "sprites/14_adjustable_desk_lamp.png",
+      "width": 54,
+      "height": 73,
+      "pivot_pixels": [
+        27,
+        65
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.2,
+        "depth": 0.2,
+        "height": 0.45
+      },
+      "source_cell": [
+        245,
+        749,
+        503,
+        1003
+      ],
+      "source_trim": [
+        58,
+        16,
+        213,
+        244
+      ],
+      "sha256": "e44a4d6f9e824e8c87b0ad48dfa1f534e43b63ec791ca5bcbdbfb4430fe32761",
+      "atlas_rect": [
+        232,
+        719,
+        54,
+        73
+      ]
+    },
+    {
+      "id": 15,
+      "name": "round_wall_clock",
+      "file": "sprites/15_round_wall_clock.png",
+      "width": 53,
+      "height": 57,
+      "pivot_pixels": [
+        26,
+        49
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.05,
+        "height": 0.35
+      },
+      "source_cell": [
+        503,
+        764,
+        776,
+        998
+      ],
+      "source_trim": [
+        46,
+        20,
+        232,
+        225
+      ],
+      "sha256": "d73e18ba3493faea5cd92b31200d727660c59897bfdb245bf859a3dc30a94a2e",
+      "atlas_rect": [
+        406,
+        727,
+        53,
+        57
+      ]
+    },
+    {
+      "id": 16,
+      "name": "twin_bell_alarm_clock",
+      "file": "sprites/16_twin_bell_alarm_clock.png",
+      "width": 35,
+      "height": 43,
+      "pivot_pixels": [
+        17,
+        35
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.12,
+        "depth": 0.06,
+        "height": 0.15
+      },
+      "source_cell": [
+        776,
+        761,
+        1024,
+        1020
+      ],
+      "source_trim": [
+        42,
+        16,
+        201,
+        235
+      ],
+      "sha256": "c12060816824c36981a7ccdb01a006bc5a542e07b9374730a7d156c54366cfe3",
+      "atlas_rect": [
+        588,
+        734,
+        35,
+        43
+      ]
+    },
+    {
+      "id": 17,
+      "name": "freestanding_photo_frame_pair",
+      "file": "sprites/17_freestanding_photo_frame_pair.png",
+      "width": 55,
+      "height": 46,
+      "pivot_pixels": [
+        27,
+        38
+      ],
+      "scale_factor": "1/6",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.1,
+        "height": 0.2
+      },
+      "source_cell": [
+        0,
+        1030,
+        283,
+        1249
+      ],
+      "source_trim": [
+        35,
+        22,
+        271,
+        207
+      ],
+      "sha256": "f696907cce7484000f79b0ae836b56d55d0e1d72f1b8f3e2b33d7f73a83fddac",
+      "atlas_rect": [
+        59,
+        949,
+        55,
+        46
+      ]
+    },
+    {
+      "id": 18,
+      "name": "potted_monstera",
+      "file": "sprites/18_potted_monstera.png",
+      "width": 125,
+      "height": 131,
+      "pivot_pixels": [
+        62,
+        123
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 0.9
+      },
+      "source_cell": [
+        283,
+        1003,
+        540,
+        1259
+      ],
+      "source_trim": [
+        12,
+        9,
+        231,
+        242
+      ],
+      "sha256": "7b641101ead98290582a6bdbd7279a379891025fca2b377e0c7a63fc3fbb8486",
+      "atlas_rect": [
+        197,
+        906,
+        125,
+        131
+      ]
+    },
+    {
+      "id": 19,
+      "name": "copper_pendant_lamp",
+      "file": "sprites/19_copper_pendant_lamp.png",
+      "width": 70,
+      "height": 92,
+      "pivot_pixels": [
+        35,
+        84
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.35,
+        "height": 0.5
+      },
+      "source_cell": [
+        540,
+        998,
+        782,
+        1271
+      ],
+      "source_trim": [
+        26,
+        10,
+        189,
+        239
+      ],
+      "sha256": "a32fb477b5f9520e06973f73c6ac31552dfdde59bb03db411025eb958b528083",
+      "atlas_rect": [
+        397,
+        926,
+        70,
+        92
+      ]
+    },
+    {
+      "id": 20,
+      "name": "cylindrical_smart_speaker",
+      "file": "sprites/20_cylindrical_smart_speaker.png",
+      "width": 32,
+      "height": 40,
+      "pivot_pixels": [
+        16,
+        32
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.1,
+        "depth": 0.1,
+        "height": 0.15
+      },
+      "source_cell": [
+        782,
+        1020,
+        1024,
+        1254
+      ],
+      "source_trim": [
+        53,
+        24,
+        185,
+        217
+      ],
+      "sha256": "6de550047c84bb690ec691d1fab36967598c0b87b7f2897ad609058ab23ddba0",
+      "atlas_rect": [
+        589,
+        952,
+        32,
+        40
+      ]
+    },
+    {
+      "id": 21,
+      "name": "headphones_on_stand",
+      "file": "sprites/21_headphones_on_stand.png",
+      "width": 46,
+      "height": 54,
+      "pivot_pixels": [
+        23,
+        46
+      ],
+      "scale_factor": "1/6",
+      "real_size_m": {
+        "width": 0.18,
+        "depth": 0.15,
+        "height": 0.28
+      },
+      "source_cell": [
+        0,
+        1249,
+        268,
+        1536
+      ],
+      "source_trim": [
+        45,
+        12,
+        230,
+        241
+      ],
+      "sha256": "a4b78b15e0c41f2f1f858846dc047ace7cb5dff9d7ce7e181a7cba7ca9f0893e",
+      "atlas_rect": [
+        63,
+        1161,
+        46,
+        54
+      ]
+    },
+    {
+      "id": 22,
+      "name": "smartphone_charging_dock",
+      "file": "sprites/22_smartphone_charging_dock.png",
+      "width": 34,
+      "height": 43,
+      "pivot_pixels": [
+        17,
+        35
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.08,
+        "depth": 0.1,
+        "height": 0.17
+      },
+      "source_cell": [
+        268,
+        1259,
+        490,
+        1536
+      ],
+      "source_trim": [
+        39,
+        15,
+        185,
+        235
+      ],
+      "sha256": "5dddae8bc2596ff6b66798ef25ba666ab3618e02d1802f5125ad9a6a5466c01c",
+      "atlas_rect": [
+        242,
+        1166,
+        34,
+        43
+      ]
+    },
+    {
+      "id": 23,
+      "name": "handheld_game_console",
+      "file": "sprites/23_handheld_game_console.png",
+      "width": 45,
+      "height": 37,
+      "pivot_pixels": [
+        22,
+        29
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.25,
+        "depth": 0.05,
+        "height": 0.12
+      },
+      "source_cell": [
+        490,
+        1271,
+        784,
+        1536
+      ],
+      "source_trim": [
+        38,
+        36,
+        270,
+        204
+      ],
+      "sha256": "6b3ffe286d9b37881c698ecbe260d14c88dec9121ecab93978caa41c991694e9",
+      "atlas_rect": [
+        410,
+        1169,
+        45,
+        37
+      ]
+    },
+    {
+      "id": 24,
+      "name": "portable_radio",
+      "file": "sprites/24_portable_radio.png",
+      "width": 46,
+      "height": 53,
+      "pivot_pixels": [
+        23,
+        45
+      ],
+      "scale_factor": "1/6",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.12,
+        "height": 0.2
+      },
+      "source_cell": [
+        784,
+        1254,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        25,
+        18,
+        210,
+        243
+      ],
+      "sha256": "ebdace5931533a1430dd1fca6b84987425ee366c6880d2419879e8246c01ed2e",
+      "atlas_rect": [
+        582,
+        1161,
+        46,
+        53
+      ]
+    }
+  ]
+}

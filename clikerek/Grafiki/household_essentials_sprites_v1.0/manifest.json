@@ -1,0 +1,892 @@
+{
+  "pack": "Everyday Household Essentials",
+  "collection": "Household",
+  "version": "1.0",
+  "asset_type": "static 2D raster props (pixel-art style)",
+  "count": 24,
+  "atlas_size": [
+    400,
+    1026
+  ],
+  "world_scale": {
+    "px_per_tile": 256,
+    "tile_diamond_px": [
+      256,
+      128
+    ],
+    "metres_per_tile": 1.5,
+    "px_per_metre_height": 100,
+    "note": "All props share this scale. It matches the 128x64 Cozy Shops Foundations tiles drawn at 2x (nearest-neighbour)."
+  },
+  "coordinate_note": "atlas_rect is [x, y, width, height] in pixels, top-left origin. pivot_pixels is local to each sprite. source_cell/source_trim refer to source/source_sheet.png before scaling (divide by the scale_factor).",
+  "pivot_note": "Suggested bottom-center anchor (width/2, height-8), not a measured ground contact point; wall decor, rugs and items placed on tables need adjustment.",
+  "license": "CC0-1.0",
+  "ai_generated": true,
+  "credit": "Designed by PtDesigns, Packaged with AI tools",
+  "assets": [
+    {
+      "id": 1,
+      "name": "upright_vacuum_cleaner",
+      "file": "sprites/01_upright_vacuum_cleaner.png",
+      "width": 70,
+      "height": 121,
+      "pivot_pixels": [
+        35,
+        113
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 1.1
+      },
+      "source_cell": [
+        0,
+        0,
+        269,
+        348
+      ],
+      "source_trim": [
+        62,
+        15,
+        224,
+        330
+      ],
+      "sha256": "90f723b25ae5f1052c418e961ab55bba9cd4abe203ecf10b4ef8fff1a7e6aa78",
+      "atlas_rect": [
+        15,
+        25,
+        70,
+        121
+      ]
+    },
+    {
+      "id": 2,
+      "name": "mop_and_wringer_bucket",
+      "file": "sprites/02_mop_and_wringer_bucket.png",
+      "width": 100,
+      "height": 171,
+      "pivot_pixels": [
+        50,
+        163
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.5,
+        "depth": 0.35,
+        "height": 1.2
+      },
+      "source_cell": [
+        269,
+        0,
+        515,
+        333
+      ],
+      "source_trim": [
+        44,
+        11,
+        216,
+        322
+      ],
+      "sha256": "b0c856650cd6c561d6ca82ba93be818b38fcd456485680629680b8691c05efae",
+      "atlas_rect": [
+        100,
+        0,
+        100,
+        171
+      ]
+    },
+    {
+      "id": 3,
+      "name": "dustpan_and_hand_brush",
+      "file": "sprites/03_dustpan_and_hand_brush.png",
+      "width": 55,
+      "height": 55,
+      "pivot_pixels": [
+        27,
+        47
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.25,
+        "height": 0.12
+      },
+      "source_cell": [
+        515,
+        0,
+        795,
+        346
+      ],
+      "source_trim": [
+        32,
+        129,
+        228,
+        326
+      ],
+      "sha256": "6b6ad26912a57b34d7e0d12e142c338860611bcbce808fc54a6b96273e1563cb",
+      "atlas_rect": [
+        222,
+        58,
+        55,
+        55
+      ]
+    },
+    {
+      "id": 4,
+      "name": "cleaning_spray_bottle",
+      "file": "sprites/04_cleaning_spray_bottle.png",
+      "width": 30,
+      "height": 48,
+      "pivot_pixels": [
+        15,
+        40
+      ],
+      "scale_factor": "1/7",
+      "real_size_m": {
+        "width": 0.1,
+        "depth": 0.07,
+        "height": 0.27
+      },
+      "source_cell": [
+        795,
+        0,
+        1024,
+        320
+      ],
+      "source_trim": [
+        53,
+        80,
+        156,
+        310
+      ],
+      "sha256": "4accc809e7192a704b6ca576883eb39d20263ba0fd50fb37224b82fc39141fa9",
+      "atlas_rect": [
+        335,
+        61,
+        30,
+        48
+      ]
+    },
+    {
+      "id": 5,
+      "name": "open_laundry_basket",
+      "file": "sprites/05_open_laundry_basket.png",
+      "width": 94,
+      "height": 78,
+      "pivot_pixels": [
+        47,
+        70
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.55,
+        "depth": 0.4,
+        "height": 0.3
+      },
+      "source_cell": [
+        0,
+        348,
+        297,
+        573
+      ],
+      "source_trim": [
+        32,
+        18,
+        269,
+        206
+      ],
+      "sha256": "025860bb322db4ced53c1793d65dce7425fc60d85d77308850a40e71ffe5061c",
+      "atlas_rect": [
+        3,
+        217,
+        94,
+        78
+      ]
+    },
+    {
+      "id": 6,
+      "name": "detergent_jug",
+      "file": "sprites/06_detergent_jug.png",
+      "width": 44,
+      "height": 58,
+      "pivot_pixels": [
+        22,
+        50
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.18,
+        "depth": 0.12,
+        "height": 0.28
+      },
+      "source_cell": [
+        297,
+        333,
+        506,
+        583
+      ],
+      "source_trim": [
+        28,
+        12,
+        174,
+        224
+      ],
+      "sha256": "ff141f10343946e6039a5794ad86c19f9a1328b482d30e82ee356c7ebdcd45ad",
+      "atlas_rect": [
+        128,
+        227,
+        44,
+        58
+      ]
+    },
+    {
+      "id": 7,
+      "name": "folded_bath_towels",
+      "file": "sprites/07_folded_bath_towels.png",
+      "width": 69,
+      "height": 63,
+      "pivot_pixels": [
+        34,
+        55
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.25,
+        "height": 0.2
+      },
+      "source_cell": [
+        506,
+        346,
+        780,
+        573
+      ],
+      "source_trim": [
+        34,
+        21,
+        248,
+        210
+      ],
+      "sha256": "b7c5fe4c3dc46ac85f575b59169b3e838fcb434b176d96f973b3319a62447ae0",
+      "atlas_rect": [
+        215,
+        225,
+        69,
+        63
+      ]
+    },
+    {
+      "id": 8,
+      "name": "lidded_wicker_hamper",
+      "file": "sprites/08_lidded_wicker_hamper.png",
+      "width": 76,
+      "height": 94,
+      "pivot_pixels": [
+        38,
+        86
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.45,
+        "depth": 0.35,
+        "height": 0.6
+      },
+      "source_cell": [
+        780,
+        320,
+        1024,
+        573
+      ],
+      "source_trim": [
+        26,
+        10,
+        208,
+        246
+      ],
+      "sha256": "98ad379128bfe31ea14aa778ee12072c24e7964d65f6139ecd709509161a179f",
+      "atlas_rect": [
+        312,
+        209,
+        76,
+        94
+      ]
+    },
+    {
+      "id": 9,
+      "name": "dish_drying_rack",
+      "file": "sprites/09_dish_drying_rack.png",
+      "width": 78,
+      "height": 68,
+      "pivot_pixels": [
+        39,
+        60
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.45,
+        "depth": 0.3,
+        "height": 0.15
+      },
+      "source_cell": [
+        0,
+        573,
+        294,
+        807
+      ],
+      "source_trim": [
+        25,
+        19,
+        273,
+        230
+      ],
+      "sha256": "18c5360244a60cde8e2f979afdf56e17398d93462440473245b4a7a034516c68",
+      "atlas_rect": [
+        11,
+        393,
+        78,
+        68
+      ]
+    },
+    {
+      "id": 10,
+      "name": "two_slot_toaster",
+      "file": "sprites/10_two_slot_toaster.png",
+      "width": 52,
+      "height": 51,
+      "pivot_pixels": [
+        26,
+        43
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.28,
+        "depth": 0.17,
+        "height": 0.19
+      },
+      "source_cell": [
+        294,
+        583,
+        533,
+        809
+      ],
+      "source_trim": [
+        20,
+        26,
+        203,
+        205
+      ],
+      "sha256": "f8bb60274a9b006f135aff0e007102ff544bb909f90ce12153dd831ceabc6c9d",
+      "atlas_rect": [
+        124,
+        402,
+        52,
+        51
+      ]
+    },
+    {
+      "id": 11,
+      "name": "electric_kettle",
+      "file": "sprites/11_electric_kettle.png",
+      "width": 49,
+      "height": 55,
+      "pivot_pixels": [
+        24,
+        47
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.22,
+        "depth": 0.16,
+        "height": 0.25
+      },
+      "source_cell": [
+        533,
+        573,
+        788,
+        803
+      ],
+      "source_trim": [
+        36,
+        18,
+        202,
+        214
+      ],
+      "sha256": "a8c69076b5f8899d7bc935d5c8cf3e3bba8f10275f6196375103c757e43053d1",
+      "atlas_rect": [
+        225,
+        400,
+        49,
+        55
+      ]
+    },
+    {
+      "id": 12,
+      "name": "pedal_trash_can",
+      "file": "sprites/12_pedal_trash_can.png",
+      "width": 59,
+      "height": 89,
+      "pivot_pixels": [
+        29,
+        81
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.45
+      },
+      "source_cell": [
+        788,
+        573,
+        1024,
+        835
+      ],
+      "source_trim": [
+        51,
+        6,
+        183,
+        227
+      ],
+      "sha256": "67fa221e81f73eea56c866f8b1028784f95a14d4b68a62ce81336e8fdda2a4be",
+      "atlas_rect": [
+        320,
+        383,
+        59,
+        89
+      ]
+    },
+    {
+      "id": 13,
+      "name": "toilet_paper_stand",
+      "file": "sprites/13_toilet_paper_stand.png",
+      "width": 54,
+      "height": 89,
+      "pivot_pixels": [
+        27,
+        81
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.2,
+        "depth": 0.2,
+        "height": 0.65
+      },
+      "source_cell": [
+        0,
+        807,
+        271,
+        1053
+      ],
+      "source_trim": [
+        82,
+        5,
+        199,
+        227
+      ],
+      "sha256": "3abf510361cabedbfe89a79d7f7723a4e40756650ed5a5fdc4d748dc955ca3b3",
+      "atlas_rect": [
+        23,
+        554,
+        54,
+        89
+      ]
+    },
+    {
+      "id": 14,
+      "name": "soap_dispenser",
+      "file": "sprites/14_soap_dispenser.png",
+      "width": 30,
+      "height": 41,
+      "pivot_pixels": [
+        15,
+        33
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.18
+      },
+      "source_cell": [
+        271,
+        809,
+        524,
+        1051
+      ],
+      "source_trim": [
+        73,
+        20,
+        186,
+        222
+      ],
+      "sha256": "e1c8fc08caf8728139683f0064ebc62bd05343a9aedfecf4cd4673c1cc511ea1",
+      "atlas_rect": [
+        135,
+        578,
+        30,
+        41
+      ]
+    },
+    {
+      "id": 15,
+      "name": "toothbrush_cup",
+      "file": "sprites/15_toothbrush_cup.png",
+      "width": 30,
+      "height": 42,
+      "pivot_pixels": [
+        15,
+        34
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.18
+      },
+      "source_cell": [
+        524,
+        803,
+        744,
+        1055
+      ],
+      "source_trim": [
+        68,
+        17,
+        183,
+        226
+      ],
+      "sha256": "b6280e39fefb2f3558f3a89da4c997f885926ae772896181bbe02e2c630fafb1",
+      "atlas_rect": [
+        235,
+        577,
+        30,
+        42
+      ]
+    },
+    {
+      "id": 16,
+      "name": "digital_bathroom_scale",
+      "file": "sprites/16_digital_bathroom_scale.png",
+      "width": 60,
+      "height": 45,
+      "pivot_pixels": [
+        30,
+        37
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.03
+      },
+      "source_cell": [
+        744,
+        835,
+        1024,
+        1021
+      ],
+      "source_trim": [
+        37,
+        34,
+        257,
+        180
+      ],
+      "sha256": "617933201bcde51f545e0be7a4b293f14b59eee9a5db4886d948ef22235733c6",
+      "atlas_rect": [
+        320,
+        576,
+        60,
+        45
+      ]
+    },
+    {
+      "id": 17,
+      "name": "television_remote",
+      "file": "sprites/17_television_remote.png",
+      "width": 41,
+      "height": 39,
+      "pivot_pixels": [
+        20,
+        31
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.05,
+        "depth": 0.18,
+        "height": 0.02
+      },
+      "source_cell": [
+        0,
+        1053,
+        266,
+        1284
+      ],
+      "source_trim": [
+        43,
+        20,
+        248,
+        207
+      ],
+      "sha256": "037b7bc072115fb3574832ab0bfe7be4011e395079163ed1514526740dd196a5",
+      "atlas_rect": [
+        29,
+        750,
+        41,
+        39
+      ]
+    },
+    {
+      "id": 18,
+      "name": "tissue_box",
+      "file": "sprites/18_tissue_box.png",
+      "width": 46,
+      "height": 43,
+      "pivot_pixels": [
+        23,
+        35
+      ],
+      "scale_factor": "1/7",
+      "real_size_m": {
+        "width": 0.24,
+        "depth": 0.12,
+        "height": 0.09
+      },
+      "source_cell": [
+        266,
+        1051,
+        509,
+        1298
+      ],
+      "source_trim": [
+        19,
+        20,
+        234,
+        213
+      ],
+      "sha256": "c7df8ad8dca503e14ebf6c354ac7f736ee61ac5d358e0ba9c19cfca9020eaf62",
+      "atlas_rect": [
+        127,
+        748,
+        46,
+        43
+      ]
+    },
+    {
+      "id": 19,
+      "name": "power_strip",
+      "file": "sprites/19_power_strip.png",
+      "width": 46,
+      "height": 39,
+      "pivot_pixels": [
+        23,
+        31
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.06,
+        "height": 0.04
+      },
+      "source_cell": [
+        509,
+        1055,
+        800,
+        1275
+      ],
+      "source_trim": [
+        11,
+        26,
+        253,
+        214
+      ],
+      "sha256": "d89318c4dcb0b8bb52706ea430d357ff9838893d74eba31c320fa250f64ff9b3",
+      "atlas_rect": [
+        227,
+        750,
+        46,
+        39
+      ]
+    },
+    {
+      "id": 20,
+      "name": "folded_ironing_board",
+      "file": "sprites/20_folded_ironing_board.png",
+      "width": 76,
+      "height": 143,
+      "pivot_pixels": [
+        38,
+        135
+      ],
+      "scale_factor": "1/2",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.1,
+        "height": 1.25
+      },
+      "source_cell": [
+        800,
+        1021,
+        1024,
+        1292
+      ],
+      "source_trim": [
+        37,
+        6,
+        159,
+        261
+      ],
+      "sha256": "c72083820fc6019900291f725ce9533d0e101e17949508fbd796de40347b9151",
+      "atlas_rect": [
+        312,
+        698,
+        76,
+        143
+      ]
+    },
+    {
+      "id": 21,
+      "name": "sneaker_pair",
+      "file": "sprites/21_sneaker_pair.png",
+      "width": 64,
+      "height": 52,
+      "pivot_pixels": [
+        32,
+        44
+      ],
+      "scale_factor": "1/5",
+      "real_size_m": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.12
+      },
+      "source_cell": [
+        0,
+        1284,
+        272,
+        1536
+      ],
+      "source_trim": [
+        19,
+        24,
+        261,
+        205
+      ],
+      "sha256": "d52b0bb9f5d6c5c1b3819c11f225157352a4435a79aebcdffff132f3d1483946",
+      "atlas_rect": [
+        18,
+        914,
+        64,
+        52
+      ]
+    },
+    {
+      "id": 22,
+      "name": "key_tray",
+      "file": "sprites/22_key_tray.png",
+      "width": 44,
+      "height": 36,
+      "pivot_pixels": [
+        22,
+        28
+      ],
+      "scale_factor": "1/8",
+      "real_size_m": {
+        "width": 0.2,
+        "depth": 0.12,
+        "height": 0.03
+      },
+      "source_cell": [
+        272,
+        1298,
+        529,
+        1536
+      ],
+      "source_trim": [
+        11,
+        34,
+        235,
+        195
+      ],
+      "sha256": "32841f2d8b16b8efd462b07e6caac9dbf25849494f72e0d37d06392d7cb3ed13",
+      "atlas_rect": [
+        128,
+        922,
+        44,
+        36
+      ]
+    },
+    {
+      "id": 23,
+      "name": "reusable_grocery_bag",
+      "file": "sprites/23_reusable_grocery_bag.png",
+      "width": 64,
+      "height": 74,
+      "pivot_pixels": [
+        32,
+        66
+      ],
+      "scale_factor": "1/4",
+      "real_size_m": {
+        "width": 0.35,
+        "depth": 0.2,
+        "height": 0.4
+      },
+      "source_cell": [
+        529,
+        1275,
+        769,
+        1536
+      ],
+      "source_trim": [
+        22,
+        6,
+        217,
+        240
+      ],
+      "sha256": "ed65a54d122b6f1df9e769f37bc86753e6d014543476d49292f4be6f0cf7f53e",
+      "atlas_rect": [
+        218,
+        903,
+        64,
+        74
+      ]
+    },
+    {
+      "id": 24,
+      "name": "delivery_box",
+      "file": "sprites/24_delivery_box.png",
+      "width": 85,
+      "height": 83,
+      "pivot_pixels": [
+        42,
+        75
+      ],
+      "scale_factor": "1/3",
+      "real_size_m": {
+        "width": 0.4,
+        "depth": 0.3,
+        "height": 0.3
+      },
+      "source_cell": [
+        769,
+        1292,
+        1024,
+        1536
+      ],
+      "source_trim": [
+        23,
+        11,
+        230,
+        213
+      ],
+      "sha256": "eb078dbc8dd52cd9ef71630ebfeb5fd52b93433ccb60ea15b18c88bb0c7b7d85",
+      "atlas_rect": [
+        307,
+        899,
+        85,
+        83
+      ]
+    }
+  ]
+}
