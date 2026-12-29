@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn6tsm5gnw614"
-path="res://.godot/imported/PokojNerda.png-02e05ba11ff050a1cdd3e74a5b0d9fea.ctex"
+uid="uid://ca3x271okiwal"
+path="res://.godot/imported/24_delivery_box.png-d61aa1f0cc2e299015dfe710f0b2fba9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Grafiki/Tło/PokojNerda.png"
-dest_files=["res://.godot/imported/PokojNerda.png-02e05ba11ff050a1cdd3e74a5b0d9fea.ctex"]
+source_file="res://Grafiki/household_essentials_sprites_v1.0/sprites/24_delivery_box.png"
+dest_files=["res://.godot/imported/24_delivery_box.png-d61aa1f0cc2e299015dfe710f0b2fba9.ctex"]
 
 [params]
 

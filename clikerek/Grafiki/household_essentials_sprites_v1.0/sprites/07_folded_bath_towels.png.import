@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://el2otue223s7"
-path="res://.godot/imported/Pokoj_Nerda.png-f0801f592b8df03ebb7a3d8743f15a46.ctex"
+uid="uid://cxjfck3sxwg2f"
+path="res://.godot/imported/07_folded_bath_towels.png-d71951f2e69309568a3d25389bdc3012.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Grafiki/Tło/Pokoj_Nerda.png"
-dest_files=["res://.godot/imported/Pokoj_Nerda.png-f0801f592b8df03ebb7a3d8743f15a46.ctex"]
+source_file="res://Grafiki/household_essentials_sprites_v1.0/sprites/07_folded_bath_towels.png"
+dest_files=["res://.godot/imported/07_folded_bath_towels.png-d71951f2e69309568a3d25389bdc3012.ctex"]
 
 [params]
 

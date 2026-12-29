@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bjr4jowgda1mt"
+
+[deps]
+
+files=["res://Grafiki/household_essentials_sprites_v1.0/asset_index.name.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.file.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.width.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.height.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.pivot.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.pivot.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.atlas.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.atlas.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.scale.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation"]
+
+source_file="res://Grafiki/household_essentials_sprites_v1.0/asset_index.csv"
+dest_files=["res://Grafiki/household_essentials_sprites_v1.0/asset_index.name.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.file.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.width.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.height.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.pivot.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.pivot.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.atlas.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.atlas.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.scale.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation", "res://Grafiki/household_essentials_sprites_v1.0/asset_index.real.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
