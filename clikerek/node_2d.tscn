@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://c03mybcp0lhde" path="res://Main.gd" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://cmxpjtw8ckf4c" path="res://Grafiki/Kursor/Kursor.png" id="2_7plk7"]
-[ext_resource type="Texture2D" uid="uid://b1c0bsi3p265r" path="res://Grafiki/Tło/room.png" id="2_fshgd"]
 [ext_resource type="Texture2D" uid="uid://dkrv0dvj068x7" path="res://icon_temp/click.svg" id="2_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://d21780hjjkh43" path="res://Grafiki/Temp/room_3x4.png" id="2_ytlpd"]
 [ext_resource type="Texture2D" uid="uid://br623eqtt0mh1" path="res://Grafiki/Ulepszenia (przedmioty)/MaskaFreddy.png" id="3_rj586"]
 [ext_resource type="Texture2D" uid="uid://c6xxcwmuehdi5" path="res://Grafiki/Ulepszenia (przedmioty)/Puppet.png" id="4_4d7sh"]
 [ext_resource type="Texture2D" uid="uid://dn8kmprw5elpb" path="res://Grafiki/Ulepszenia (przedmioty)/PurpleGuy.png" id="5_ir8iy"]
@@ -73,7 +73,7 @@ offset_left = -5.0
 offset_right = 1915.0
 offset_bottom = 1080.0
 mouse_filter = 2
-texture = ExtResource("2_fshgd")
+texture = ExtResource("2_ytlpd")
 
 [node name="MaskaFreddySprite" type="Sprite2D" parent="." unique_id=1519349961]
 visible = false
@@ -274,52 +274,55 @@ scale = Vector2(0.19270833, 0.18796296)
 texture = ExtResource("35_ma08v")
 
 [node name="DoorSprite" type="Sprite2D" parent="." unique_id=897151232]
-position = Vector2(358, 448)
-scale = Vector2(0.32552078, 0.38171294)
+position = Vector2(243.00003, 473)
+scale = Vector2(1.3813035, 1.2260871)
 texture = ExtResource("36_lbrxf")
 
 [node name="WindowSprite" type="Sprite2D" parent="." unique_id=1401559509]
-position = Vector2(1254, 314.99994)
-scale = Vector2(0.80189234, 0.74208575)
+position = Vector2(1203, 323)
+scale = Vector2(0.96021366, 0.96251005)
 texture = ExtResource("37_cjlbh")
 
 [node name="PlantSprite" type="Sprite2D" parent="." unique_id=711175108]
-position = Vector2(973.00006, 878.00006)
-scale = Vector2(1.2, 1.2)
+z_index = 1
+position = Vector2(1196, 811)
+scale = Vector2(1.479978, 1.4585022)
 texture = ExtResource("38_ytlpd")
 
 [node name="ClockSprite" type="Sprite2D" parent="." unique_id=1411607069]
-position = Vector2(1586, 372)
-scale = Vector2(2, 2)
+position = Vector2(814, 201)
+scale = Vector2(1.8271605, 1.8695652)
 texture = ExtResource("39_2v765")
 
 [node name="Low_bookcaseSprite" type="Sprite2D" parent="." unique_id=945178651]
-position = Vector2(621, 474)
-scale = Vector2(1.5, 1.5)
+z_index = 1
+position = Vector2(502.16876, 526.5923)
+scale = Vector2(1.2885823, 1.2605395)
 texture = ExtResource("38_xfyss")
 
 [node name="WardrobeSprite" type="Sprite2D" parent="." unique_id=86638560]
-position = Vector2(1716, 563)
+position = Vector2(1624.0001, 543)
+scale = Vector2(1.4663309, 1.2964205)
 texture = ExtResource("39_3ngjr")
 
 [node name="BedSprite" type="Sprite2D" parent="." unique_id=1002963996]
-position = Vector2(887.00006, 372)
-scale = Vector2(1.3, 1.3)
+position = Vector2(654, 430)
+scale = Vector2(0.9634607, 0.9412818)
 texture = ExtResource("40_4qosj")
 
 [node name="Computer_deskSprite" type="Sprite2D" parent="." unique_id=377998848]
-position = Vector2(1207, 420)
-scale = Vector2(1.5, 1.5)
+position = Vector2(1081.7017, 530.40247)
+scale = Vector2(1.1054552, 1.0228356)
 texture = ExtResource("37_xjt7e")
 
 [node name="Desktop_MonitorSprite" type="Sprite2D" parent="." unique_id=1830123217]
-position = Vector2(1182, 327)
-scale = Vector2(1.5, 1.5)
+position = Vector2(1047.0001, 370.00003)
+scale = Vector2(1.1527374, 1.212967)
 texture = ExtResource("41_cjlbh")
 
 [node name="Computer_towerSprite" type="Sprite2D" parent="." unique_id=2007956319]
-position = Vector2(1261, 358)
-scale = Vector2(1.1, 1.1)
+position = Vector2(1166, 432.00003)
+scale = Vector2(1.6970583, 1.5387638)
 texture = ExtResource("42_kfelt")
 
 [node name="ZikoFrame" type="TextureRect" parent="." unique_id=444647054]
@@ -363,6 +366,7 @@ grow_horizontal = 0
 icon = ExtResource("48_ytlpd")
 
 [node name="ShopPanel" type="Panel" parent="CanvasLayer" unique_id=1223463337]
+visible = false
 anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
