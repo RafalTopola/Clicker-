@@ -311,17 +311,17 @@ scale = Vector2(0.9634607, 0.9412818)
 texture = ExtResource("40_4qosj")
 
 [node name="Computer_deskSprite" type="Sprite2D" parent="." unique_id=377998848]
-position = Vector2(1081.7017, 530.40247)
-scale = Vector2(1.1054552, 1.0228356)
+position = Vector2(1092, 521)
+scale = Vector2(1.0185746, 0.90906894)
 texture = ExtResource("37_xjt7e")
 
 [node name="Desktop_MonitorSprite" type="Sprite2D" parent="." unique_id=1830123217]
-position = Vector2(1047.0001, 370.00003)
+position = Vector2(1055, 370)
 scale = Vector2(1.1527374, 1.212967)
 texture = ExtResource("41_cjlbh")
 
 [node name="Computer_towerSprite" type="Sprite2D" parent="." unique_id=2007956319]
-position = Vector2(1166, 432.00003)
+position = Vector2(1178, 430)
 scale = Vector2(1.6970583, 1.5387638)
 texture = ExtResource("42_kfelt")
 
